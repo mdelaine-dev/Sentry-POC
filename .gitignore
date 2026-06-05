@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+*.log
+output/
+data/raw/
+.DS_Store
+.ipynb_checkpoints/
+models/*.pt
+models/*.weights
